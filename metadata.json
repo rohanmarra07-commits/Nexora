@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA",
+  "description": "Financial literacy, paper trading, entrepreneurship, digital creation, and global macro intelligence academy for young adults.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
